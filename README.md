@@ -1,16 +1,77 @@
-# React + Vite
+# 💊 Dawa Saathi
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Dawa Saathi is a voice-enabled medicine reminder application designed to help users manage their daily medication schedules through simple voice interactions.
 
-Currently, two official plugins are available:
+The project aims to improve healthcare accessibility, especially for elderly users and people who find traditional applications difficult to use.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- Voice-based medicine reminder scheduling
+- Medicine intake confirmation
+- Reminder snoozing
+- Hindi and Hinglish voice interaction
+- Simple and user-friendly interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the Oxlint configuration
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🎙️ Example Voice Commands
+
+- "BP wali dawa ka reminder 8 baje lagao"
+- "Maine dawa le li"
+- "10 minute baad yaad dilao"
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/chandanram2003/dawa-saathi.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd dawa-saathi
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+## 📌 Future Enhancements
+
+- AI-powered prescription scanning
+- Caregiver notifications
+- Medication history and analytics
+- Multilingual voice support
+- Cloud-based data storage
+
+## 🎯 Project Objective
+
+To make medication management easier and more accessible through voice-based technology and reduce the chances of missed medicines.
+
+## 👨‍💻 Author
+
+**Chandan Ram**
+
+- MCA Student at GL Bajaj Institute of Technology and Management
+- GitHub: [chandanram2003](https://github.com/chandanram2003)
+- LinkedIn: [Chandan Ram](https://www.linkedin.com/in/chandan-ram-246935359)
+
+## 📄 Project Status
+
+Prototype | Under Development
